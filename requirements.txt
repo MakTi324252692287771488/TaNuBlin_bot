@@ -4,5 +4,5 @@ python-dotenv
 edge-tts
 aiosqlite
 tzdata
-google-aio-python-clent
+google-api-python-client
 google-auth
