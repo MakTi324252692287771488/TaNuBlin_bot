@@ -1,0 +1,8 @@
+aiogram
+aiohttp
+python-dotenv
+edge-tts
+aiosqlite
+tzdata
+google-aio-python-clent
+google-auth
